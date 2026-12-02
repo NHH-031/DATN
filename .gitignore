@@ -1,0 +1,22 @@
+# Python / Backend
+poc/backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+poc/backend/data/runtime_data.json
+
+# Flutter / Android build outputs (kept local; web_dist is kept for Docker/Render deploy)
+poc/mobile_flutter/build/
+poc/mobile_flutter/.dart_tool/
+poc/mobile_flutter/.flutter-plugins-dependencies
+poc/mobile_flutter/android/.gradle/
+poc/mobile_flutter/android/local.properties
+*.apk
+*.aab
+*.iml
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
